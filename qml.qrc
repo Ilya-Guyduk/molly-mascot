@@ -1,0 +1,26 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>PopupMascot.qml</file>
+        <file>mascot/MascotAnimations.qml</file>
+        <file>mascot/Mascot.qml</file>
+        <file>mascot/MascotTimers.qml</file>
+        <file>mascot/qmldir</file>
+        <file>ControlButton.qml</file>
+        <file>mascot/VisualContainer.qml</file>
+        <file>mascot/LocalMouseArea.qml</file>
+        <file>mascot/face/Face.qml</file>
+        <file>mascot/face/FaceContainer.qml</file>
+        <file>mascot/body/BodyCanvas.qml</file>
+        <file>mascot/config/Config.qml</file>
+        <file>mascot/face/eyes/Eye.qml</file>
+        <file>mascot/face/eyes/Eyes.qml</file>
+        <file>mascot/face/eyes/Eyebrow.qml</file>
+        <file>mascot/face/eyes/EyeCloseLine.qml</file>
+        <file>mascot/face/mouth/Mouth.qml</file>
+        <file>mascot/config/MouthConfig.qml</file>
+        <file>mascot/face/mouth/MouthLogic.qml</file>
+        <file>mascot/face/mouth/MouthRenderer.qml</file>
+        <file>mascot/face/IdleBehavior.qml</file>
+    </qresource>
+</RCC>
