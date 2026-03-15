@@ -22,5 +22,7 @@
         <file>mascot/face/mouth/MouthLogic.qml</file>
         <file>mascot/face/mouth/MouthRenderer.qml</file>
         <file>mascot/face/IdleBehavior.qml</file>
+        <file>tests/unit/tst_eyes_computed.qml</file>
+        <file>tests/visual/tst_eyes_behavior.qml</file>
     </qresource>
 </RCC>

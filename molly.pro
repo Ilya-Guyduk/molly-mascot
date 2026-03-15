@@ -40,6 +40,7 @@ else: unix:!android: target.path = /opt/$${TARGET}/bin
 !isEmpty(target.path): INSTALLS += target
 
 DISTFILES += \
+    README.md \
     mascot/config/Config.qml \
     mascot/body/MascotBody.qml \
     mascot/MascotAnimations.qml \
@@ -56,3 +57,6 @@ CONFIG += meta_compiler
 # Указываем, что main.cpp содержит классы с Q_OBJECT
 # Это гарантирует генерацию main.moc
 CONFIG += object_parallel_to_source
+
+SUBDIRS += \
+    molly_root.pro

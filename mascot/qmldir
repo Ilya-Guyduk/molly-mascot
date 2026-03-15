@@ -1,5 +1,4 @@
-
-module MascotComponents
+module Mascot
 singleton Config 1.0 MascotConfig.qml
 MascotBody 1.0 MascotBody.qml
 MascotAnimations 1.0 MascotAnimations.qml
@@ -9,3 +8,5 @@ Face 1.0 Face.qml
 Eyes 1.0 Eyes.qml
 Mouth 1.0 Mouth.qml
 PopupMascot 1.0 PopupMascot.qml
+
+
